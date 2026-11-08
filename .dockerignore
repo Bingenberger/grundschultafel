@@ -9,3 +9,9 @@
 !public/timer/index.html
 !scripts/
 !scripts/**
+# Shipped journal cards (small WebP only); migrate.mjs seeds missing ones into TAFEL_ASSET_DIR
+!public/assets/journal/**
+public/assets/journal/**/*.png
+public/assets/journal/**/*.jpg
+public/assets/journal/**/*.jpeg
+public/assets/journal/**/*.md
