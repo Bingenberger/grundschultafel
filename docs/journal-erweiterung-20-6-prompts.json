@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark. No other words or lettering in artwork except any exact educational word or numeral explicitly required by the Subject. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "MEDIENBILDUNG",
+      "subject": "a friendly teacher and two primary-school children exploring different kinds of media at a wooden classroom desk: a picture book, a blue unbranded tablet showing a simple landscape photo, small headphones and a camera; teacher points to a magnifying-glass symbol card while children compare information thoughtfully, no words or logos",
+      "filename": "MEDIENBILDUNG.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "HANDSCHRIFT",
+      "subject": "a primary-school child practising neat handwriting in a large lined exercise book, carefully tracing broad pencil loops and gentle connected curves with a relaxed pencil grip; a wooden pencil, simple tracing-pattern card and eraser nearby, no readable words",
+      "filename": "HANDSCHRIFT.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "WORT DES TAGES",
+      "subject": "a large classroom picture card showing a leafy tree, below it exactly FOUR wooden letter tiles clearly spelling BAUM from left to right B A U M, two primary-school children point to the tree and tiles; the educational word BAUM is explicitly allowed, no other words",
+      "filename": "WORT_DES_TAGES.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "REGENPAUSE",
+      "subject": "three primary-school children enjoying a calm indoor break while rain falls outside a classroom window: one works on a simple puzzle, two play with wooden blocks on a rug, a closed umbrella and small raincloud pictogram nearby; no outdoor play",
+      "filename": "REGENPAUSE.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "DIENSTE VERTEILEN",
+      "subject": "a friendly teacher and three primary-school children assigning classroom duties on a low wooden board; picture cards show a broom, watering can and books, children attach small portrait tokens beside the duty pictograms; no names or written labels",
+      "filename": "DIENSTE_VERTEILEN.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "ABSCHLUSSKREIS",
+      "subject": "four diverse primary-school children and a friendly teacher sitting in a closing circle on a pale rug, one child holds a small talking stone and shares a final thought, others listen, a soft setting-sun pictogram and closed books indicate the end of the day",
+      "filename": "ABSCHLUSSKREIS.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "FÜNFERGRUPPE",
+      "subject": "exactly FIVE primary-school children collaborating around ONE round wooden table, slightly elevated viewpoint so all five distinct heads and all five faces are clearly visible; a shared nature poster and coloured pencils on the table, no teacher, no background people or extra faces",
+      "filename": "FÜNFERGRUPPE.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "SECHSERGRUPPE",
+      "subject": "exactly SIX primary-school children collaborating around ONE hexagonal wooden table, one child on each side, slightly elevated viewpoint showing all six distinct heads and all six faces; building a shared wooden block model, no teacher, no background people or extra faces",
+      "filename": "SECHSERGRUPPE.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "VORWISSEN AKTIVIEREN",
+      "subject": "a friendly teacher and three primary-school children recalling what they already know about trees; children attach small unlettered picture cards of a leaf, acorn and roots to a board around a central tree picture, small thought bubbles and a light bulb symbol show recalling knowledge",
+      "filename": "VORWISSEN_AKTIVIEREN.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "AUSTAUSCH",
+      "subject": "four primary-school children exchanging their ideas in two facing pairs at a classroom table, each pair shows one another a drawing from an open exercise book and talks thoughtfully; two small speech bubbles with different simple shape pictograms, no words or text",
+      "filename": "AUSTAUSCH.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "WAHLAUFGABE",
+      "subject": "a primary-school child freely choosing one of three clearly displayed classroom task trays: a picture book, a counting puzzle and a drawing sheet; the child reaches towards the drawing tray while two other children choose differently, small branching arrow pictogram, no checklists or words",
+      "filename": "WAHLAUFGABE.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "PFLICHTAUFGABE",
+      "subject": "two primary-school children concentrating on the same required learning task at a wooden table; a large task card with a simple pencil-and-book pictogram is clearly displayed, one child works in an exercise book while the other checks a small single-task checklist; no text",
+      "filename": "PFLICHTAUFGABE.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "WIEGEN",
+      "subject": "two primary-school children using a simple wooden balance scale on a classroom table, one places a smooth stone in one pan and another adds wooden weights to the opposite pan, a small basket of natural objects nearby; clearly comparing weight without numerals or words",
+      "filename": "WIEGEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "FALTEN",
+      "subject": "two primary-school children folding coloured paper carefully at a wooden table, one presses a crisp fold in an ochre paper square while the other makes a simple paper boat; two finished paper boats and a clear unlettered picture-step card nearby, no scissors or glue",
+      "filename": "FALTEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "HILFESTATION",
+      "subject": "a small welcoming classroom help station on a low wooden shelf with three trays of hint cards showing a light bulb, magnifying glass and counting counters, one child picks up a useful card while another returns a card; small friendly helping-hand pictogram on the shelf, no words",
+      "filename": "HILFESTATION.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "KLASSENFEST",
+      "subject": "a joyful primary-school classroom celebration with four diverse children and a teacher, muted paper bunting, a shared table with fruit and small snacks, two children play a simple cooperative game while two decorate a paper garland, no birthday crown or birthday cake",
+      "filename": "KLASSENFEST.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "FENSTERDIENST",
+      "subject": "a primary-school child using an easily reachable window handle to tilt open a small classroom ventilation window, another child stands safely beside a low table and observes a gentle fresh-air breeze moving a leaf, a friendly teacher nearby; children remain standing on the floor, no text",
+      "filename": "FENSTERDIENST.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "BÜCHERDIENST",
+      "subject": "two primary-school children caring for classroom books: one carries a neat stack of reading books and hands a book to a seated classmate, another returns books upright to a low shelf; clear responsibility for distributing and organising books, no lettering on spines",
+      "filename": "BÜCHERDIENST.png"
+    },
+    {
+      "folder": "material",
+      "title": "BLEISTIFT",
+      "subject": "one large natural wooden graphite pencil shown diagonally as a clean stationery still life, sharp graphite tip clearly visible, a simple sharpener and a few curled pencil shavings beside it, small unlettered paper with soft graphite loops; no branding or other pencils",
+      "filename": "BLEISTIFT.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "ENTFÄLLT",
+      "subject": "a classroom schedule picture card showing an outdoor ball game is clearly crossed out with one large muted terracotta X, two other small faded unaltered activity cards remain beside it, a hand removes the crossed-out card from a low wooden schedule board; clear cancelled-activity symbol, no extra text",
+      "filename": "ENTFÄLLT.png"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark. No other words or lettering in artwork except any exact educational word or numeral explicitly required by the Subject. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "PSYCHOMOTORIK",
+      "subject": "three children exploring a playful movement course in a school gym with a friendly teacher, one balances on a low foam beam close to the floor, one steps through flat hoops and one gently rolls a soft ball, safe low equipment, body awareness and coordination, no words",
+      "filename": "PSYCHOMOTORIK.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "SPRECHEN UND ZUHÖREN",
+      "subject": "two children facing each other in a small classroom conversation corner, one tells a story holding a picture card while the other listens attentively with hands resting quietly, simple speech bubble with a tree pictogram and small ear symbol indicate speaking and listening, no written words",
+      "filename": "SPRECHEN_UND_ZUHÖREN.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "RÄTSEL DES TAGES",
+      "subject": "a teacher presenting a daily picture riddle to three curious children, board shows a partially covered picture of a hedgehog with only its spines and nose visible through two small windows, a large question mark above, thoughtful playful expressions, no letters or numerals",
+      "filename": "RÄTSEL_DES_TAGES.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "HOFPAUSE",
+      "subject": "four children enjoying a schoolyard break, two play with a ball on a clear open area, one skips with a rope and another walks beside a bench, simple school building and tree in the background, teacher calmly supervising at a distance, no words",
+      "filename": "HOFPAUSE.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "ABHOLZEIT",
+      "subject": "a friendly adult collecting their child at the school gate after afternoon care, child with backpack greets the adult while a teacher says goodbye nearby, another parent and child waiting calmly in the background, warm orderly school departure, no signs or written words",
+      "filename": "ABHOLZEIT.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "FÖRDERGRUPPE",
+      "subject": "a friendly teacher working closely with exactly three children around a small semicircular support table, children practise the same accessible matching task with simple shape cards and wooden counters, encouraging focused atmosphere, no words or numerals",
+      "filename": "FÖRDERGRUPPE.png"
+    },
+    {
+      "folder": "sitzordnungen",
+      "title": "TREFFPUNKT",
+      "subject": "four children gathering around a clearly marked meeting spot on a classroom rug, a large round star marker on the floor and a small matching star sign on a low stand identify the shared meeting point, children arriving and facing the marker, no written words",
+      "filename": "TREFFPUNKT.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "WERKSTATTARBEIT",
+      "subject": "a classroom learning workshop with three clearly distinct hands-on stations on low wooden tables: a child explores natural objects with a magnifier, two children construct a model and another child draws observations, small trays and picture instruction cards, no readable text",
+      "filename": "WERKSTATTARBEIT.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "ZIELSCHEIBE",
+      "subject": "three children giving learning feedback by placing small coloured tokens on a large paper target with three concentric rings lying on a classroom table, one clear central bullseye, no darts or weapons, calm thoughtful expressions, no words or numerals",
+      "filename": "ZIELSCHEIBE.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "BAUEN",
+      "subject": "three children cooperatively building a sturdy wooden block tower and bridge on a classroom rug, one carefully adds a large block while others stabilise the structure, wooden blocks clearly the main material, no words",
+      "filename": "BAUEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "MODELLIEREN",
+      "subject": "two children shaping soft clay at a protected classroom table, one rolls a clay coil and the other models a small bowl with both hands, rounded wooden modelling tools and a finished clay animal nearby, no paint or lettering",
+      "filename": "MODELLIEREN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "MUSIK HÖREN",
+      "subject": "three children sitting comfortably and listening attentively to a small unbranded classroom speaker, relaxed faces and one child with eyes gently closed, a few delicate musical-note symbols above, no instruments being played or singing, no words",
+      "filename": "MUSIK_HÖREN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "UHRZEIT ABLESEN",
+      "subject": "two children and a teacher reading a large teaching clock on a wooden classroom table, exactly twelve clear numerals 1 to 12 correctly ordered clockwise, minute hand points straight up to 12 and short hour hand points to 3, exactly 3 oclock, child points to the clock, these clock numerals explicitly permitted, no extra words or numbers",
+      "filename": "UHRZEIT_ABLESEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "WEITERÜBEN",
+      "subject": "a motivated child continuing to practise a familiar shape-pattern task at a classroom table, completed example card nearby and another matching practice sheet in progress, pencil and small encouraging repeat-arrow symbol, teacher offers a warm supportive smile, no words or numerals",
+      "filename": "WEITERÜBEN.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "PROJEKTTAG",
+      "subject": "a lively school project day about nature, four children and a teacher working together on a large shared habitat model made from cardboard, leaves and craft materials, one child makes a tree while another adds a paper animal and two arrange the landscape, no written signs",
+      "filename": "PROJEKTTAG.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "TISCHDIENST",
+      "subject": "two children caring for classroom desks after an activity, one wipes a wooden tabletop with a damp cloth while the other arranges pencil cups and exercise books neatly, clearly classroom desk duty with no meal or food, no words",
+      "filename": "TISCHDIENST.png"
+    },
+    {
+      "folder": "rollen",
+      "title": "GESPRÄCHSLEITUNG",
+      "subject": "one child leading a discussion with three classmates at a table, leader holds a talking stone and gently invites a raised-hand classmate to speak, others listen, small speech-bubble badge identifies the facilitation role, no written words",
+      "filename": "GESPRÄCHSLEITUNG.png"
+    },
+    {
+      "folder": "material",
+      "title": "HEFT",
+      "subject": "one thin school exercise book with a muted sage-green cover lying beside another open thin exercise book showing neat horizontal ruled lines, visible centre staples and paper edges distinguish it from a hardback book, small pencil nearby, no branding or lettering",
+      "filename": "HEFT.png"
+    },
+    {
+      "folder": "material",
+      "title": "ORDNER",
+      "subject": "one large dusty-blue lever-arch school binder standing upright with a sage-green binder open beside it, clearly visible two-ring metal mechanism and simple blank divider sheets, clean stationery still life, blank spine labels, no words",
+      "filename": "ORDNER.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "UNSER ZIEL",
+      "subject": "two children and a teacher looking at a simple classroom learning-goal board showing a large star at the end of three stepping-stone pictograms, one child points to the destination star and another holds a picture card of the intended finished model, clear shared goal orientation, no written text or numerals",
+      "filename": "UNSER_ZIEL.png"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark. No other words or lettering in artwork except any exact educational word or numeral explicitly required by the Subject. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "PROGRAMMIEREN",
+      "subject": "two primary-school children programming a small friendly floor robot together on a square classroom grid mat, one arranges three large arrow cards to plan the route and another presses the robot's simple start button; a blue unbranded tablet shows matching arrow blocks without text; playful logical thinking",
+      "filename": "PROGRAMMIEREN.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "TEXTILES GESTALTEN",
+      "subject": "two primary-school children creating simple textile crafts at a wooden table: one weaves muted blue and ochre yarn on a small wooden weaving frame, another threads a large blunt plastic needle through pre-punched felt; balls of yarn, felt pieces and child-safe scissors nearby",
+      "filename": "TEXTILES_GESTALTEN.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "RECHTSCHREIBEN",
+      "subject": "two primary-school children practising spelling with a friendly teacher, arranging individual wooden letter tiles next to a picture card of a sun; tiles clearly spell only the correct German word SONNE with exactly five tiles S O N N E, an open lined exercise book and pencil nearby; the word SONNE is allowed inside the illustration",
+      "filename": "RECHTSCHREIBEN.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "UMWELTBILDUNG",
+      "subject": "three diverse primary-school children learning to care for the environment outdoors: one sorts a clean paper scrap into a blue recycling box with paper pictogram, another waters a young tree, another observes a small insect hotel with a magnifying glass; leaves and a small globe symbol",
+      "filename": "UMWELTBILDUNG.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "ANWESENHEIT",
+      "subject": "a friendly teacher and two primary-school children checking who is present on a low classroom board containing six simple portrait cards with small green check markers; one child attaches their own portrait token, two classmates wave in the background, no written names or numbers",
+      "filename": "ANWESENHEIT.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "ZAHL DES TAGES",
+      "subject": "a large classroom display card featuring the single large numeral 5, exactly five wooden counters arranged clearly in one row below it, one primary-school child points to the numeral and another holds up an open hand showing five fingers; the numeral 5 is explicitly allowed, no other numerals or words",
+      "filename": "ZAHL_DES_TAGES.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "ATEMÜBUNG",
+      "subject": "three diverse primary-school children sitting comfortably cross-legged on a pale sage rug practising slow breathing, eyes gently closed and hands resting on their bellies, one soft flowing blue line and a small feather illustrate gentle breaths; calm uncluttered classroom corner",
+      "filename": "ATEMÜBUNG.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "ARBEITSPLATZ VORBEREITEN",
+      "subject": "two primary-school children preparing neat individual workspaces at a wooden classroom table, one places an open exercise book and ruler in front of them, another arranges a pencil case and pencil, a small unlettered picture checklist shows book, pencil and ruler; clear tidy organisation",
+      "filename": "ARBEITSPLATZ_VORBEREITEN.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "DREIERGRUPPE",
+      "subject": "exactly THREE primary-school children of varied appearances cooperating around one small round wooden table with a shared picture poster and coloured pencils; all three children fully visible and engaged, no teacher, no background people or extra faces",
+      "filename": "DREIERGRUPPE.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "VIERERGRUPPE",
+      "subject": "exactly FOUR primary-school children of varied appearances cooperating around one square wooden table, each child seated on a different side, working together on a large tree puzzle; all four faces visible, no teacher or extra people, slight elevated view",
+      "filename": "VIERERGRUPPE.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "ERKLÄRUNG",
+      "subject": "a friendly primary-school teacher demonstrating a simple task to three attentive children, showing how to fold a paper square into a triangle using a large example sheet, one child watches closely while holding their own unfolded paper; clear step-by-step demonstration with no words",
+      "filename": "ERKLÄRUNG.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "ERGEBNISSICHERUNG",
+      "subject": "three primary-school children and a friendly teacher collecting what they learned onto a shared classroom poster, the children attach completed drawings of leaves and small unlettered picture-note cards while the teacher points to a final summary arrangement; small green check symbol",
+      "filename": "ERGEBNISSICHERUNG.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "ZÄHLEN",
+      "subject": "two primary-school children counting exactly SIX large wooden counters arranged in a neat row on a table, one child points to each counter in order while the other follows attentively, a small wooden tray nearby; no numeral cards or equations",
+      "filename": "ZÄHLEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "BASTELN",
+      "subject": "three primary-school children making paper flowers together at a wooden classroom table, one folds coloured paper, another uses rounded child-safe scissors, another glues paper petals; muted coloured sheets, glue stick and finished simple flowers, cheerful creative activity",
+      "filename": "BASTELN.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "SCHULGARTEN",
+      "subject": "a friendly teacher and three primary-school children tending a school vegetable garden in raised wooden beds, one plants a seedling, one waters lettuces, another gently harvests a carrot; small hand trowel and a school building in the background, no signs or text",
+      "filename": "SCHULGARTEN.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "MUSEUMSBESUCH",
+      "subject": "a friendly museum guide and three curious primary-school children visiting a natural-history museum, guide points to a large dinosaur skeleton exhibit behind a low barrier, one child holds a small unlettered observation sheet, another looks closely at a fossil display; no written labels",
+      "filename": "MUSEUMSBESUCH.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "TABLETDIENST",
+      "subject": "two primary-school children responsibly distributing classroom tablets from a low wooden charging cabinet, one hands a protected blue tablet to a seated classmate while another checks that remaining tablets are neatly placed in numbered-free slots; no cables near faces, no logos or text",
+      "filename": "TABLETDIENST.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "LICHTDIENST",
+      "subject": "a primary-school child switches off a classroom wall light using a reachable light switch as daylight streams through a nearby window, another classmate points to the now-unlit ceiling lamp, low bookshelf and a small sun pictogram; clear light-saving classroom duty",
+      "filename": "LICHTDIENST.png"
+    },
+    {
+      "folder": "material",
+      "title": "MÄPPCHEN",
+      "subject": "one large open sage green zippered pencil case displayed as a clear stationery still life, inside are three pencils, coloured pencils, a small ruler and an eraser neatly arranged, a blue pencil and sharpener beside it; no branding, no people",
+      "filename": "MÄPPCHEN.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "ZUM SCHLUSS",
+      "subject": "a left-to-right sequence of three small picture cards: a faded open book, a faded paint palette, then a strongly highlighted final card showing a neatly packed schoolbag and waving hand, a warm terracotta arrow leads to the LAST card, small ochre emphasis rays around the final card; no extra words in artwork",
+      "filename": "ZUM_SCHLUSS.png"
+    }
+  ]
+}

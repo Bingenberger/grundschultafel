@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark, no other words or lettering in artwork. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "SCHWIMMEN",
+      "subject": "three diverse primary-school children in a shallow swimming pool having a swimming lesson with an attentive instructor at the pool edge; one child practises with an ochre kickboard, another with blue flotation noodles, clear calm water and simple pool lane, cheerful learning atmosphere",
+      "filename": "SCHWIMMEN.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "DAZ",
+      "subject": "a friendly teacher supporting two primary-school children learning German as a second language at a small wooden table; picture cards depicting an apple, a house and a ball, one child points to a picture and another speaks; small speech bubbles with picture symbols only, no flags or written words",
+      "filename": "DAZ.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "COMPUTERUNTERRICHT",
+      "subject": "two primary-school children learning together at a desktop computer on a wooden classroom desk; monitor shows simple large colourful geometric blocks, one child operates the mouse and another points at the screen, keyboard, no text or brands",
+      "filename": "COMPUTERUNTERRICHT.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "FÖRDERUNTERRICHT",
+      "subject": "a friendly teacher patiently supporting a small group of two primary-school children at a round table, practising with red and blue counting counters and simple picture cards; encouraging expressions, personalised learning, no words in artwork",
+      "filename": "FÖRDERUNTERRICHT.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "KALENDER",
+      "subject": "a wooden perpetual classroom calendar on a tabletop with a large grid of day squares, a small moveable terracotta marker highlighting one square, a sun and leaf seasonal pictogram, a child turns one calendar page; no printed numbers or letters",
+      "filename": "KALENDER.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "WETTER",
+      "subject": "two primary-school children observing the weather through a classroom window; outside fluffy clouds and sunshine, on a low table a large simple thermometer without numerals, four illustrated weather cards depicting sun, cloud, rain and snow; one child points at the sky",
+      "filename": "WETTER.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "MITTAGESSEN",
+      "subject": "three diverse primary-school children eating lunch together at a low wooden school dining table, ceramic plates with rice, vegetables and simple patties, cups of water and cutlery, warm communal meal; no packaging or written labels",
+      "filename": "MITTAGESSEN.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "RUHEPAUSE",
+      "subject": "three primary-school children taking a peaceful quiet rest on a soft sage green rug with small cushions in a classroom relaxation corner; one lies with eyes closed, another sits calmly breathing, a third rests against a pillow, tiny soft cloud motifs",
+      "filename": "RUHEPAUSE.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "PLENUM",
+      "subject": "a friendly teacher and a whole primary-school class represented by six diverse children gathered for one shared discussion, children seated facing a low classroom board showing an unlettered sun picture, one raises a hand while everyone listens; clearly a whole-class activity",
+      "filename": "PLENUM.png"
+    },
+    {
+      "folder": "sitzordnungen",
+      "title": "KINOSITZ",
+      "subject": "six primary-school children sitting closely in two staggered rows on the floor, all facing the SAME direction toward a low classroom board at the upper right showing a simple leaf picture, backs and side profiles visible, teacher beside the board; clearly cinema-style classroom seating, not a circle",
+      "filename": "KINOSITZ.png"
+    },
+    {
+      "folder": "sitzordnungen",
+      "title": "STUHLKREIS",
+      "subject": "six diverse primary-school children sitting on six separate wooden chairs arranged in an obvious closed circle, slight elevated viewpoint clearly shows the open centre and chair legs; no table and no floor seating, friendly discussion",
+      "filename": "STUHLKREIS.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "LERNZIEL",
+      "subject": "a large friendly archery target with concentric circles in muted sage, blue and ochre and a red arrow hitting the centre, two primary-school children point at an open exercise book with a finished star-shaped task; visual metaphor for a clear learning goal",
+      "filename": "LERNZIEL.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "ÜBUNG",
+      "subject": "two primary-school children practising tasks at a wooden desk, one writes repeated simple loops and lines in an exercise book, another arranges counting counters into tidy groups, a small wooden sand timer and neatly stacked practice cards nearby; focused positive repetition",
+      "filename": "ÜBUNG.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "SCHREIBEN",
+      "subject": "a primary-school child at a wooden desk writing carefully with a graphite pencil in an open lined exercise book, relaxed correct seated posture, pencil case and a small stack of notebooks nearby, handwritten lines and loops only with no readable words",
+      "filename": "SCHREIBEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "KOPFRECHNEN",
+      "subject": "two primary-school children thinking about mental arithmetic without writing, one holds a hand thoughtfully to the chin, another counts subtly on fingers; small thought bubbles containing simple red and blue groups of dots and a plus symbol, no written equations or numerals",
+      "filename": "KOPFRECHNEN.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "KEHRDIENST",
+      "subject": "two primary-school children sweeping small paper scraps from the classroom floor together; one uses a child-sized wooden broom, the other holds a dustpan near the floor, a low bookshelf in the background, clearly caring for classroom cleanliness",
+      "filename": "KEHRDIENST.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "MÜLLDIENST",
+      "subject": "two primary-school children emptying a small classroom rubbish bin together into a larger waste container; one carries the small bin while the other holds the large lid open, a few crumpled paper scraps visible inside; clean friendly school setting, no written labels",
+      "filename": "MÜLLDIENST.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "DANACH",
+      "subject": "a row of three small picture cards arranged left to right: a faded open book as current activity, a clearly highlighted central card with a paint palette as the NEXT activity, a faint final ball card; large muted terracotta arrow from the first toward the second, ochre emphasis rays around the central card; no people or clocks, no words in artwork",
+      "filename": "DANACH.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "ERLEDIGT",
+      "subject": "a large sage green check mark beside a small completed task sheet with three check boxes all ticked, a closed blue exercise book with a pencil resting beside it, tiny restrained celebratory stars; unmistakable finished-task symbol, no words in artwork",
+      "filename": "ERLEDIGT.png"
+    },
+    {
+      "folder": "material",
+      "title": "TABLET",
+      "subject": "one simple modern classroom tablet with a muted blue protective case and an unbranded screen displaying four large colourful educational pictograms (book, counting blocks, palette, musical note), a stylus alongside, slight three-quarter perspective on white, no text or logos",
+      "filename": "TABLET.png"
+    }
+  ]
+}

@@ -64,6 +64,7 @@ docker pull ghcr.io/bingenberger/grundschultafel:0.1.0 && docker tag ghcr.io/bin
 - Mehrere Seiten pro Notizbuch, beliebig hinzufügen, löschen, umschalten
 - Notizbücher speichern, laden, umbenennen und löschen
 - Journal-Seitenleiste mit vorgefertigten Tagesstruktur-Bildern
+- Bildauswahl nach Kategorien, mit Suche und eigenen Favoriten je Lehrkraft
 
 ### Benutzerverwaltung
 - Mehrere Lehrerkonten mit PIN-Login (keine Passworteingabe, nur Tastenfeld)

@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark. No other words or lettering in artwork except any exact educational word or numeral explicitly required by the Subject. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "MATHEMATIKFÖRDERUNG",
+      "subject": "a friendly teacher supporting one child understanding quantities at a small classroom table, a clearly structured ten-frame holding exactly five blue counters in its top row and five empty cells in its bottom row, wooden counting cubes and a simple exercise book nearby, no numerals or lettering",
+      "filename": "MATHEMATIKFÖRDERUNG.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "SPRACHFÖRDERUNG",
+      "subject": "a friendly teacher and two children practising spoken language using large picture cards showing an apple, a house and a cat, one child describes a picture while another listens, small speech bubbles with matching pictograms, no letters or written words",
+      "filename": "SPRACHFÖRDERUNG.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "SCHULTASCHE AUSPACKEN",
+      "subject": "a child arriving at school takes an exercise book out of an open school backpack on a low classroom bench and places it beside a pencil case and lunchbox, a second child puts away a jacket in the background, clear morning unpacking action, no words",
+      "filename": "SCHULTASCHE_AUSPACKEN.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "HAUSAUFGABENZEIT",
+      "subject": "three children quietly doing homework at a shared classroom table in supervised afternoon care, a friendly adult nearby, open exercise books and pencil cases, a small house-and-pencil picture card identifies homework time, no readable text",
+      "filename": "HAUSAUFGABENZEIT.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "FANTASIEREISE",
+      "subject": "three relaxed children resting on individual soft classroom mats with eyes gently closed while a seated teacher tells an imaginary journey, one large delicate thought cloud contains a peaceful island, soft hills and a little sailboat, calm daylight, no words",
+      "filename": "FANTASIEREISE.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "ARBEIT MIT DER LEHRKRAFT",
+      "subject": "one primary-school child and one friendly teacher working together face-to-face at a small classroom table, teacher carefully explains a simple picture task and child points to a matching card, warm direct interaction, no other children or text",
+      "filename": "ARBEIT_MIT_DER_LEHRKRAFT.png"
+    },
+    {
+      "folder": "sitzordnungen",
+      "title": "STEHKREIS",
+      "subject": "exactly six children standing upright in a clearly visible circle on a classroom floor, slightly elevated viewpoint, open centre with a small circle marker, everyone facing inward, no chairs, no table, no seated figures",
+      "filename": "STEHKREIS.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "FRAGENRUNDE",
+      "subject": "a teacher and four children sitting in a classroom discussion circle, two children raise their hands with curious expressions, large speech bubbles contain clear question marks, a picture task on a low board nearby, no written words",
+      "filename": "FRAGENRUNDE.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "AUSBLICK",
+      "subject": "a teacher and two children looking together at the next planned learning activity on a small classroom board, a finished drawing on the left leads via a large curved arrow to a seed-planting picture on the right, a pot and seeds beside it, forward-looking hopeful mood, no words or numbers",
+      "filename": "AUSBLICK.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "DAUMENFEEDBACK",
+      "subject": "exactly three children at a classroom table each showing one clear hand gesture: left child thumb up, middle child thumb horizontal sideways, right child thumb down, calm thoughtful friendly expressions, all three hands clearly visible and anatomically natural, no additional symbols or words",
+      "filename": "DAUMENFEEDBACK.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "MINDMAP",
+      "subject": "three children creating a pictorial mind map on a large sheet at a table, central tree illustration connected by clearly branching lines to a leaf, roots, an acorn, a bird and a wood slice, one child adds a branch with a pencil, picture-based map with no words",
+      "filename": "MINDMAP.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "MALEN",
+      "subject": "two children painting a colourful flower and a landscape on sheets at a protected classroom table using brushes and watercolour paint pans, water jar and broad visible brush strokes, clear painting action, no lettering",
+      "filename": "MALEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "ZEICHNEN",
+      "subject": "two children drawing careful outlines of a leaf and a small house on white paper using graphite pencils, simple pencil sketches and a real leaf as a model, eraser and sharpener nearby, no paint, no lettering",
+      "filename": "ZEICHNEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "TANZEN",
+      "subject": "four children dancing together in a bright school movement room, varied natural dancing poses with raised arms and rhythmic steps, a small unbranded music speaker and a few music-note symbols, open uncluttered floor, no words",
+      "filename": "TANZEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "EXPERTENAUFGABE",
+      "subject": "an engaged child tackling a more challenging geometry puzzle at a classroom table, complex tangram-like wooden shapes being arranged into a large bridge outline, task card marked with a small gold star, teacher nearby encouraging independent problem solving, no words or numerals",
+      "filename": "EXPERTENAUFGABE.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "WANDERTAG",
+      "subject": "a primary-school class on a day hike along a gentle countryside footpath, four children carrying small backpacks walk with a teacher past meadow flowers and wooded hills, practical walking shoes, a simple trail marker without lettering, friendly clear daytime scene",
+      "filename": "WANDERTAG.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "GARDEROBENDIENST",
+      "subject": "two children tidying the low school cloakroom area, one hangs a jacket neatly on a child-height hook and another pairs shoes below the bench, scarves and coats in muted colours, coat hooks marked with simple animal pictograms, no written names",
+      "filename": "GARDEROBENDIENST.png"
+    },
+    {
+      "folder": "rollen",
+      "title": "PROTOKOLL",
+      "subject": "a child acting as the recorder during a small class meeting, writing short neutral pencil strokes on a clipboard while two classmates discuss and show a picture card, recorder has attentive expression, a small pencil-and-paper pictogram identifies this role, no readable written text",
+      "filename": "PROTOKOLL.png"
+    },
+    {
+      "folder": "material",
+      "title": "BUNTSTIFTE",
+      "subject": "a clean stationery still life with seven sharpened wooden coloured pencils fanned out beside a sage green pencil cup and a small paper rainbow drawn in coloured pencil, visible coloured leads, muted harmonious palette, no graphite pencils or branding or lettering",
+      "filename": "BUNTSTIFTE.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "UNSER TAG",
+      "subject": "a small wooden daily schedule board with a clear vertical sequence of four large unlettered picture cards showing morning circle, learning with books, lunchbox and outdoor play, a gentle sun symbol above and one child pointing to the whole plan, no clock numerals or written labels",
+      "filename": "UNSER_TAG.png"
+    }
+  ]
+}

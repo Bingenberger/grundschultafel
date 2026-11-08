@@ -50,3 +50,9 @@ yarn-error.log*
 next-env.d.ts
 
 .private/
+
+# Journal-Bildoriginale (groß, bleiben lokal); committet werden die
+# verkleinerten .webp-Karten aus scripts/optimize-journal-images.cjs
+/public/assets/journal/**/*.png
+/public/assets/journal/**/*.jpg
+/public/assets/journal/**/*.jpeg

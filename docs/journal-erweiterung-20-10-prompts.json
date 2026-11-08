@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark. No other words or lettering in artwork except any exact educational word or numeral explicitly required by the Subject. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "ARBEITSGEMEINSCHAFT",
+      "subject": "four children enjoying an optional after-school creative club with a friendly adult, two build a wooden model while two create paper puppets at a shared table, welcoming mixed-age school club setting, no written signs or letters",
+      "filename": "ARBEITSGEMEINSCHAFT.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "INFORMATIK",
+      "subject": "two children with a teacher exploring computer science by arranging a clear sequence of arrow cards directing a small toy robot through a simple square floor grid towards a star, a small laptop nearby showing matching simple arrows, no readable code, words or numerals",
+      "filename": "INFORMATIK.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "MORGENARBEIT",
+      "subject": "three children calmly beginning individual morning tasks as they arrive in a bright classroom, one writes in an exercise book, one sorts a simple puzzle and one reads a picture book, small rising-sun symbol near the window and backpacks beside desks, no words",
+      "filename": "MORGENARBEIT.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "FREIES SPIEL",
+      "subject": "four children freely choosing play activities on a classroom rug, two build together with wooden blocks, one plays with animal figures and another completes a puzzle, open toy shelf nearby, relaxed self-directed play, no teacher-led task or written text",
+      "filename": "FREIES_SPIEL.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "KOMPLIMENTERUNDE",
+      "subject": "four children sitting in a warm classroom circle, one child offers a small heart picture card to a smiling classmate and others listen appreciatively, little speech bubble containing a heart, clear friendly appreciation ritual, no words",
+      "filename": "KOMPLIMENTERUNDE.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "ZUFALLSGRUPPE",
+      "subject": "six children forming two groups by drawing coloured tokens from a cloth bag held by a teacher, exactly three green and three blue tokens visible, children gather with matching token colours, clear random grouping action, no numbers or words",
+      "filename": "ZUFALLSGRUPPE.png"
+    },
+    {
+      "folder": "sitzordnungen",
+      "title": "U-FORM",
+      "subject": "elevated three-quarter view of classroom desks arranged in a clear U shape with three connected sides and a wide open front facing a small teaching board, six children sitting on chairs along the outside edges, centre completely open, no fourth desk row closing the U, no lettering",
+      "filename": "U-FORM.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "VERTIEFUNG",
+      "subject": "three curious children extending a simple learning idea further, a basic two-block bridge model on a small side card and a larger more complex bridge they are testing with toy vehicles on the table, thoughtful discussion with light-bulb thought bubble, no text",
+      "filename": "VERTIEFUNG.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "RÜCKMELDUNG",
+      "subject": "two children giving constructive feedback on a classmates drawing at a table, the artist shows a landscape sheet while a peer points kindly to one part and another offers an idea, speech bubbles show a star and a light bulb, attentive respectful expressions, no words",
+      "filename": "RÜCKMELDUNG.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "LERNTAGEBUCH",
+      "subject": "a child reflecting on learning and recording a small tree drawing in a personal spiral notebook, simple unlettered page sections marked with a light bulb, a star and a question mark, pencil and completed classroom task nearby, thoughtful calm expression, no readable words",
+      "filename": "LERNTAGEBUCH.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "IDEENSAMMLUNG",
+      "subject": "four children gathering ideas together around a low classroom board, adding separate small picture cards of a leaf, a bird, a flower and a tree to a shared collection, one large light bulb symbol above the collection, no branching map lines or written words",
+      "filename": "IDEENSAMMLUNG.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "LAUTLESETANDEM",
+      "subject": "exactly two children practising paired reading from the same open illustrated book at a classroom desk, one child reads aloud with a small sound-line symbol beside the mouth while the other follows the same line with a finger, supportive equal partnership, no readable text",
+      "filename": "LAUTLESETANDEM.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "ABHEFTEN",
+      "subject": "a child placing a hole-punched worksheet into an open two-ring school binder, both metal rings clearly open and aligned with two punched holes in the sheet, neat stack of papers beside the binder, wooden classroom table, no readable writing",
+      "filename": "ABHEFTEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "GELD ZÄHLEN",
+      "subject": "two children counting school play money on a classroom table, sorting realistic round silver and gold-coloured coins into small groups beside a few simple banknotes and an open coin purse, clear counting gestures, money has simple geometric symbols instead of readable denominations, no words",
+      "filename": "GELD_ZÄHLEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "LERNCHECK",
+      "subject": "a child completing a short friendly learning check with a teacher nearby, task sheet shows three small pictorial matching tasks and empty response boxes, a small magnifying-glass-and-check pictogram beside the sheet, quiet focused classroom setting, no readable text or numerals",
+      "filename": "LERNCHECK.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "KLASSENFAHRT",
+      "subject": "a teacher accompanying four children arriving for an overnight class trip at a welcoming youth hostel, children carry small wheeled suitcases and backpacks, a rolled sleeping bag and simple bunk-bed pictogram on a small unlettered sign suggest overnight stay, no lettering",
+      "filename": "KLASSENFAHRT.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "SPIELEDIENST",
+      "subject": "two children checking and tidying classroom board games on a low shelf, one returns wooden playing pieces and a die to an open game box while the other stacks closed game boxes neatly, clear classroom responsibility, no printed lettering",
+      "filename": "SPIELEDIENST.png"
+    },
+    {
+      "folder": "rollen",
+      "title": "HELFERKIND",
+      "subject": "one child serving as the classroom helper, wearing a simple small helping-hand badge and kindly assisting a classmate to organise task materials, an adult teacher in the background, peers at equal height, supportive friendly interaction, no text",
+      "filename": "HELFERKIND.png"
+    },
+    {
+      "folder": "material",
+      "title": "WASSERFARBEN",
+      "subject": "a clean art-material still life showing an open rectangular watercolour paint box with twelve visible paint pans arranged in two rows of six, a wooden paintbrush and a water jar beside it, small paper with gentle colour swatches, no brands or lettering",
+      "filename": "WASSERFARBEN.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "NEU",
+      "subject": "a child adding a fresh picture card of a painting activity to a classroom daily schedule board, the newly inserted card is highlighted by a small golden starburst and two sparkle symbols while older book and lunch cards remain subdued, clear newly-added activity, no words or numerals",
+      "filename": "NEU.png"
+    }
+  ]
+}

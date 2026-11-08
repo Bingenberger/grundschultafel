@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark. No other words or lettering in artwork except any exact educational word or numeral explicitly required by the Subject. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "GESUNDHEITSBILDUNG",
+      "subject": "a teacher and two children exploring healthy everyday habits: a fruit bowl, drinking water, a handwashing picture card and a movement pictogram at a classroom table; no medical procedures or words",
+      "filename": "GESUNDHEITSBILDUNG.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "SPRACHBETRACHTUNG",
+      "subject": "two children and a teacher examining sentence structure by arranging three picture cards showing a child, a running action and a dog along a wooden sentence strip, magnifying glass and speech bubble with pictograms; no written words",
+      "filename": "SPRACHBETRACHTUNG.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "LESEFÖRDERUNG",
+      "subject": "a teacher encouraging one child reading a large illustrated book at a quiet small table, child follows a line with a reading window strip, simple picture cards nearby, no readable lettering",
+      "filename": "LESEFÖRDERUNG.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "SATZ DES TAGES",
+      "subject": "two children assembling exactly three word cards in a straight row, reading the exact short German sentence Der Hund spielt. The three cards read Der and Hund and spielt. respectively, with the full stop attached to spielt. A picture of a playful dog above. This exact educational sentence is permitted; no other words",
+      "filename": "SATZ_DES_TAGES.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "FRAGE DES TAGES",
+      "subject": "a teacher holding a card with one clear question mark, three children in a morning circle thinking and offering ideas, small speech bubbles show sun, leaf and cloud pictograms, no words",
+      "filename": "FRAGE_DES_TAGES.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "OBSTPAUSE",
+      "subject": "three children enjoying a short fruit break at a classroom table, sharing apple slices, banana pieces and grapes from small lunchboxes, cheerful calm scene, no sweets or lettering",
+      "filename": "OBSTPAUSE.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "PARTNERWECHSEL",
+      "subject": "exactly four children in two classroom pairs, two central children moving to their new partners with two clear curved arrows indicating the exchange, each child carries a workbook, welcoming eye contact, no extra people",
+      "filename": "PARTNERWECHSEL.png"
+    },
+    {
+      "folder": "sitzordnungen",
+      "title": "BODENKREIS",
+      "subject": "six children sitting cross-legged directly on a pale circular classroom rug, clear floor circle with an open centre and a talking stone, slightly elevated view, no chairs or tables",
+      "filename": "BODENKREIS.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "VERMUTUNGEN",
+      "subject": "three children discussing what may happen when a seed grows, seed pot on table, separate thought bubbles show a sprout, a small plant and a tall flower, one child raises a hand to offer a hypothesis, no text or answer markings",
+      "filename": "VERMUTUNGEN.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "PLANUNG",
+      "subject": "three children planning a construction project before starting, pointing to a simple three-step pictorial plan showing loose blocks, building and a finished bridge, wooden blocks and pencils nearby, arrows connect the steps, no words or numerals",
+      "filename": "PLANUNG.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "ZUSATZAUFGABE",
+      "subject": "a child has completed an exercise book marked by a green check token and now takes an additional puzzle task from a separate ochre tray marked with a simple plus symbol, calm engaged classroom scene, no words",
+      "filename": "ZUSATZAUFGABE.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "QUIZ",
+      "subject": "a teacher presents a leaf picture question and three possible tree pictures on a board, three children hold answer paddles with different geometric symbols, friendly shared guessing game, no words or numerals",
+      "filename": "QUIZ.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "AUSSCHNEIDEN",
+      "subject": "two children cutting simple large shapes from coloured paper using child-sized round-tipped scissors at a classroom table, one cuts along a dotted curved outline, neat offcuts and completed circles nearby, no glue or words",
+      "filename": "AUSSCHNEIDEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "KLEBEN",
+      "subject": "two children applying glue from an unbranded glue stick to pre-cut coloured paper shapes and pressing them onto a house-and-tree collage, clear gluing action at a clean wooden table, no scissors or lettering",
+      "filename": "KLEBEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "WIEDERHOLEN",
+      "subject": "a child revisits familiar learning cards with a teacher at a small table, a large circular arrow around two simple picture cards and a completed workbook suggest practising something already learned, encouraging expressions, no text",
+      "filename": "WIEDERHOLEN.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "SCHULFEST",
+      "subject": "a cheerful school festival in a primary-school courtyard, children from different classes and two adults enjoying cooperative games and an artwork display, school entrance and muted bunting behind, fruit stall at one side, no signs or words",
+      "filename": "SCHULFEST.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "HEFTEDIENST",
+      "subject": "two children distributing thin school exercise books to seated classmates, one carries a neat stack of notebooks, the other places a notebook on a desk, exercise books clearly distinct from thick reading books, no written names",
+      "filename": "HEFTEDIENST.png"
+    },
+    {
+      "folder": "material",
+      "title": "RADIERGUMMI",
+      "subject": "one large cream and dusty-blue rectangular eraser beside a graphite pencil line partly erased on white paper, a few tiny eraser crumbs, simple close stationery still life, no branding or lettering",
+      "filename": "RADIERGUMMI.png"
+    },
+    {
+      "folder": "material",
+      "title": "LINEAL",
+      "subject": "one large wooden school ruler diagonally beside a pencil and paper with a straight drawn line, ruler has evenly spaced short and long measurement ticks but no numerals or lettering, simple stationery still life",
+      "filename": "LINEAL.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "VERSCHOBEN",
+      "subject": "a schedule board with two adjacent time slots, a child moves a ball-game picture card from the first slot to the later slot on the right, one large curved right-pointing arrow shows postponement, small clock pictogram, no crosses or words",
+      "filename": "VERSCHOBEN.png"
+    }
+  ]
+}

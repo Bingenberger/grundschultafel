@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark. No other words or lettering in artwork except any exact educational word or numeral explicitly required by the Subject. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "DEUTSCHFÖRDERUNG",
+      "subject": "a friendly teacher supporting one child with reading and writing at a small table, an illustrated picture book, simple letter-shape cards and a pencil exercise book, child matches a picture of an apple to a picture card, no readable words or letters",
+      "filename": "DEUTSCHFÖRDERUNG.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "FORDERUNTERRICHT",
+      "subject": "two curious children independently tackling a challenging enrichment task with a teacher, a complex wooden construction puzzle and a logic-pattern board, little light-bulb and star pictograms suggest deeper thinking, focused interested expressions, no text or numerals",
+      "filename": "FORDERUNTERRICHT.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "BEGRÜSSUNG",
+      "subject": "a teacher welcoming three children at the classroom doorway in the morning, one child waves and another returns a friendly greeting with a hand over the heart, small backpacks and welcoming smiles, no words",
+      "filename": "BEGRÜSSUNG.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "TAGESLIED",
+      "subject": "a teacher and four children singing a shared morning song in a small classroom circle, teacher strums a simple acoustic guitar, children sing with open mouths, a sun picture and a few restrained musical-note symbols suggest the daily song, no lettering",
+      "filename": "TAGESLIED.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "STILLEÜBUNG",
+      "subject": "three children sitting comfortably on classroom cushions with eyes gently closed and hands resting quietly on their knees, a small sand timer and a single feather in the centre, peaceful still attentive mood, no sleeping poses, no words",
+      "filename": "STILLEÜBUNG.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "SITZNACHBAR",
+      "subject": "exactly two children sitting immediately beside one another at the same double classroom desk, they turn slightly towards each other and compare a simple picture task in their exercise books, clearly neighbouring seats, no other people or text",
+      "filename": "SITZNACHBAR.png"
+    },
+    {
+      "folder": "sitzordnungen",
+      "title": "HALBKREIS",
+      "subject": "exactly six children seated on individual chairs in a clearly visible semicircle opening towards a small teaching board, elevated three-quarter view shows the half-circle arrangement and the open front, all children face the board, no complete circle or tables",
+      "filename": "HALBKREIS.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "PROBLEMSTELLUNG",
+      "subject": "a teacher and three children examining a small model river with a toy figure on one bank and a target flag on the other, gap with no bridge raises the problem of how to cross, loose wooden building blocks nearby, one large question mark above the gap, no text",
+      "filename": "PROBLEMSTELLUNG.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "VERGLEICH",
+      "subject": "two children and a teacher comparing two different arrangements of exactly six wooden counters on two separate mats, left arrangement two rows of three and right arrangement three rows of two, children point out similarities, no written equations or numerals",
+      "filename": "VERGLEICH.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "BLITZLICHT",
+      "subject": "four children and a teacher in a brief sharing circle, one child holds a talking stone and gives a short contribution represented by a small speech bubble with a simple sun pictogram, others listen, a tiny lightning-bolt symbol on a small card signifies the quick sharing method, no words",
+      "filename": "BLITZLICHT.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "SCHREIBKONFERENZ",
+      "subject": "three children discussing and improving a story draft at a wooden classroom table, one author reads from an illustrated writing sheet, another points to one section and a third offers a helpful idea with a pencil, speech bubbles show a light bulb and a pencil pictogram, no readable words",
+      "filename": "SCHREIBKONFERENZ.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "BEOBACHTEN",
+      "subject": "two children carefully observing a small snail on a leaf through a handheld magnifying glass at a classroom nature table, another leaf and a small unlettered drawing notebook nearby, attentive curious expressions, snail remains gently undisturbed, no words",
+      "filename": "BEOBACHTEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "SORTIEREN",
+      "subject": "two children sorting mixed wooden geometric pieces into three shallow trays, one tray contains only circles, one only squares and one only triangles, clear matching shapes regardless of colour, remaining mixed pieces at centre, no words or numbers",
+      "filename": "SORTIEREN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "RHYTHMUS KLATSCHEN",
+      "subject": "three children and a teacher clapping a shared rhythm in a classroom music circle, hands shown meeting in natural clapping gestures, a few musical notes and simple long-short beat marks above, small drum nearby, no words",
+      "filename": "RHYTHMUS_KLATSCHEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "RUHEPLATZ",
+      "subject": "one child calmly sitting in a welcoming classroom quiet corner on a comfortable cushion beside a low shelf, soft rug, small picture book, sensory ball and gentle privacy screen, child looks relaxed and safe, no isolation or punishment imagery, no text",
+      "filename": "RUHEPLATZ.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "RADFAHRTRAINING",
+      "subject": "three primary-school children wearing well-fitted helmets practising bicycle handling on a closed schoolyard course with cones, one child rides through a slalom while two wait on bikes, a teacher supervises nearby, no cars or traffic, no words",
+      "filename": "RADFAHRTRAINING.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "KALENDERDIENST",
+      "subject": "two children updating a low classroom calendar board, one places a day tile and another points to a weather pictogram, board shows a clear weekly grid with seven columns and a sun above it, tiles use simple dots and symbols instead of letters or numbers",
+      "filename": "KALENDERDIENST.png"
+    },
+    {
+      "folder": "rollen",
+      "title": "REDELISTE",
+      "subject": "one child managing speaking turns at a small class meeting, holds a clipboard with a neat vertical list of three small portrait tokens and matching empty checkboxes, two classmates raise their hands while the child points to the next portrait, no written names or words",
+      "filename": "REDELISTE.png"
+    },
+    {
+      "folder": "material",
+      "title": "KOPFHÖRER",
+      "subject": "one pair of comfortable over-ear school headphones in muted dusty blue and sage green, large padded ear cups and adjustable headband clearly visible, coiled audio cable beside them, clean simple stationery-style still life, no people, brands or lettering",
+      "filename": "KOPFHÖRER.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "NOCH OFFEN",
+      "subject": "a small classroom task board with three activity picture cards showing reading, drawing and building, each has a clearly EMPTY outlined checkbox, a small stack of waiting task cards and an unfilled circle marker convey tasks still to do, no check marks or crosses, no words or numbers",
+      "filename": "NOCH_OFFEN.png"
+    }
+  ]
+}

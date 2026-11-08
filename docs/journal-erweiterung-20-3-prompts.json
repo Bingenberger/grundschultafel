@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark, no other words or lettering in artwork. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "tagesablauf",
+      "title": "TAGESPLAN BESPRECHEN",
+      "subject": "a friendly teacher and three primary-school children discussing a vertical daily picture schedule on a low classroom board; the schedule shows an open book, paint palette, lunch plate and ball, one child points to the first activity while the others listen; no words on the board",
+      "filename": "TAGESPLAN_BESPRECHEN.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "TRINKPAUSE",
+      "subject": "three diverse primary-school children taking a short water break beside a classroom table; one drinks from a reusable blue water bottle, another from a clear cup, another pours water from a small pitcher; refreshing calm scene, no labels",
+      "filename": "TRINKPAUSE.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "LERNZEIT",
+      "subject": "three primary-school children each quietly working on a chosen learning task in one classroom: writing in an exercise book, arranging counting blocks, reading a picture card; a small wooden sand timer on the shared table; focused independent learning time",
+      "filename": "LERNZEIT.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "VERABSCHIEDUNG",
+      "subject": "a friendly teacher at a classroom doorway waving goodbye to three smiling primary-school children wearing little backpacks as they leave school; low coat rack, a small potted plant and warm late-afternoon light; clear end-of-day farewell",
+      "filename": "VERABSCHIEDUNG.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "ARBEITSAUFTRAG",
+      "subject": "a friendly teacher explains a clear task to three attentive primary-school children, pointing to a large card with three simple illustrated steps: observe a leaf with a magnifier, draw the leaf, put the drawing into a tray; picture steps only, no words or numerals",
+      "filename": "ARBEITSAUFTRAG.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "ERARBEITUNG",
+      "subject": "three primary-school children actively exploring a learning problem together at a wooden table, examining leaves with a magnifying glass, sorting them by shape and sketching observations on paper; a plain unlettered question card and small book nearby; concentrated discovery",
+      "filename": "ERARBEITUNG.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "PRÄSENTATION",
+      "subject": "two primary-school children standing proudly beside a large hand-made poster showing a tree and garden animals, one points to the poster while the other speaks; three classmates sit listening attentively in front; poster contains pictures only, no text",
+      "filename": "PRÄSENTATION.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "ABSCHLUSS",
+      "subject": "a friendly teacher and three primary-school children finish a lesson together at a wooden desk; children close their exercise books and place completed papers in a tray, a small sage green check-mark card indicates a completed lesson; positive calm ending",
+      "filename": "ABSCHLUSS.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "PARTNERINTERVIEW",
+      "subject": "exactly two primary-school children sitting facing each other on separate wooden chairs; one asks a question while holding an unlettered picture-question card, the other responds with a friendly gesture; small speech bubbles with an ear symbol and a favourite-animal pictogram only, no words",
+      "filename": "PARTNERINTERVIEW.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "ROLLENSPIEL",
+      "subject": "three primary-school children acting out a small pretend shop together: one child behind a simple wooden shop counter offers toy apples, a second is the customer carrying a basket, a third holds a small role card with a shopping-bag pictogram; paper play money without numerals, no signs",
+      "filename": "ROLLENSPIEL.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "ZUHÖREN",
+      "subject": "one primary-school child tells a short story while two classmates listen attentively, facing the speaker with relaxed hands and interested expressions; a large subtle ear pictogram floats above the listening children, simple classroom rug, no words or text bubbles",
+      "filename": "ZUHÖREN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "SILBEN SCHWINGEN",
+      "subject": "two primary-school children practising syllable rhythm through gentle swinging arm movements, next to a large picture card of a banana with exactly THREE clear curved syllable arcs underneath it; small rhythm dots and flowing motion lines, no written word, no letters or other arcs",
+      "filename": "SILBEN_SCHWINGEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "TIPPKARTE NUTZEN",
+      "subject": "a primary-school child at a wooden desk picks up a small learning hint card showing a glowing light bulb and a simple picture clue, an open exercise book in front and two more hint cards in a small wooden stand; independent use of a helpful clue, no words",
+      "filename": "TIPPKARTE_NUTZEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "SELBSTEINSCHÄTZUNG",
+      "subject": "a primary-school child thoughtfully reviews an exercise book and places a wooden marker on one of three simple learning-level cards showing a seed, a sprout and a grown plant; one hand rests thoughtfully near the chin; self-assessment, no scores or text",
+      "filename": "SELBSTEINSCHÄTZUNG.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "BÜCHEREI",
+      "subject": "three diverse primary-school children visiting a cosy school library with low wooden bookshelves, one chooses a book from a shelf, another reads on a small cushion, a third carries two books to a borrowing desk; no visible lettering on book spines",
+      "filename": "BÜCHEREI.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "WALDTAG",
+      "subject": "a friendly teacher and three primary-school children with little backpacks exploring a woodland clearing; one observes an acorn with a magnifying glass, another looks at a fern, another points to a bird on a branch; leaves, tree trunks and gentle woodland light",
+      "filename": "WALDTAG.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "MATERIALDIENST",
+      "subject": "two primary-school children organising and distributing classroom supplies from a low shelf: one carries a wooden tray with counting counters and rulers, another hands out a cup of pencils to a classmate at a desk; clearly classroom material responsibility",
+      "filename": "MATERIALDIENST.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "WETTERDIENST",
+      "subject": "a primary-school child responsible for weather reporting looks through the classroom window and attaches a sun-and-cloud pictogram to a small daily weather board on an easel, while another classmate listens; a simple thermometer without numerals nearby, no words",
+      "filename": "WETTERDIENST.png"
+    },
+    {
+      "folder": "rollen",
+      "title": "MODERATION",
+      "subject": "one primary-school child leading a class council, seated with an unlettered agenda clipboard and holding a small talking stick, three classmates listen and one raises a hand; a small ear and hand symbol on two agenda cards, clearly a child chairing the discussion",
+      "filename": "MODERATION.png"
+    },
+    {
+      "folder": "material",
+      "title": "KLEBER",
+      "subject": "one child-safe glue stick with a sage green unlettered wrapper and its cap beside it, a small open glue pot with a wooden spreading stick, coloured craft paper and a neatly glued paper flower on a sheet; uncluttered stationery still life, no branding or text",
+      "filename": "KLEBER.png"
+    }
+  ]
+}

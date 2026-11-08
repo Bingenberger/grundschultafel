@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark, no other words or lettering in artwork. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "tagesablauf",
+      "title": "MORGENKREIS",
+      "subject": "five diverse primary-school children and one friendly teacher sitting in a morning circle on a pale round rug; a small sunrise motif and simple unlettered weather symbols on a small board; welcoming start-of-day ritual",
+      "filename": "MORGENKREIS.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "ANKOMMEN",
+      "subject": "two primary-school children arriving in a classroom doorway, one takes off a backpack beside a low wooden coat rack, the teacher waves a friendly welcome; small potted plant and morning sunlight",
+      "filename": "ANKOMMEN.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "BEWEGUNGSPAUSE",
+      "subject": "three diverse primary-school children doing a short movement break beside their desks: stretching arms upwards, balancing on one leg, and gentle jumping; lively but uncluttered, no sports equipment",
+      "filename": "BEWEGUNGSPAUSE.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "TAGESRÜCKBLICK",
+      "subject": "three primary-school children looking back together at an unlettered picture timeline of today's activities: a book, a paint brush and a ball; one points to the sequence, another shows a thumbs-up; small setting sun symbol",
+      "filename": "TAGESRÜCKBLICK.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "EINSTIEG",
+      "subject": "a friendly teacher and three primary-school children curious about a closed wooden discovery box on a table, one child raises a hand, the teacher begins to open the box, small light bulb symbol of curiosity",
+      "filename": "EINSTIEG.png"
+    },
+    {
+      "folder": "unterrichtsphasen",
+      "title": "REFLEXION",
+      "subject": "two primary-school children thoughtfully reviewing an open exercise book and a small unlettered learning portfolio, one points to a completed task, another considers what they learned; small thought bubble showing a glowing light bulb",
+      "filename": "REFLEXION.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "LERNSPIEL",
+      "subject": "three diverse primary-school children playing a simple cooperative educational board game at a low wooden table; a colourful winding game track, large wooden dice and chunky game pieces, all smiling and focused; no letters or numbers on board",
+      "filename": "LERNSPIEL.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "PROJEKTARBEIT",
+      "subject": "three diverse primary-school children collaboratively building a small cardboard model of a school garden, one paints, one assembles a cardboard house, another places a paper tree; a plain unlettered planning sheet nearby",
+      "filename": "PROJEKTARBEIT.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "VORLESEN",
+      "subject": "a friendly primary-school teacher seated in an armchair holding an open picture book facing three attentive children on a small rug, so the children listen to the teacher reading aloud; calm cosy classroom",
+      "filename": "VORLESEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "EXPERIMENTIEREN",
+      "subject": "two primary-school children with clear safety goggles at a wooden table carrying out a safe water experiment, dropping a leaf and a cork in a clear bowl of water to observe floating; magnifying glass and empty observation sheet nearby; no flames or chemicals",
+      "filename": "EXPERIMENTIEREN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "HILFE HOLEN",
+      "subject": "a primary-school child at a desk raises one hand and looks at a friendly teacher who bends beside the child and points supportively to an open exercise book; asking for help is welcoming and normal",
+      "filename": "HILFE_HOLEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "PARTNERFEEDBACK",
+      "subject": "two primary-school children at one desk giving constructive feedback on a child's drawing on paper; one points kindly at the work and the other listens while holding a pencil; one small speech bubble with a star symbol only, no words",
+      "filename": "PARTNERFEEDBACK.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "GEBURTSTAG",
+      "subject": "a primary-school birthday child wearing a simple paper crown sits with two happy classmates at a small table with a little birthday cake with three candles; a small wrapped present and muted paper bunting; cheerful classroom celebration",
+      "filename": "GEBURTSTAG.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "AUSFLUG",
+      "subject": "a friendly teacher leading four diverse primary-school children with little backpacks along a gentle outdoor path toward a leafy tree and distant small museum-like building; picnic bag and walking shoes, anticipation and discovery",
+      "filename": "AUSFLUG.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "TAFELDIENST",
+      "subject": "two primary-school children cleaning a classroom chalkboard together, one wipes the low green board with a sponge while the other holds a small bucket and cloth; board nearly clean with a few faint chalk marks, no words",
+      "filename": "TAFELDIENST.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "AUSTEILDIENST",
+      "subject": "a primary-school child carrying a tidy stack of exercise books and handing one to a seated classmate at a wooden desk; another classmate waits at the next desk; clearly distributing classroom material",
+      "filename": "AUSTEILDIENST.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "PFLANZENDIENST",
+      "subject": "two primary-school children caring for classroom plants on a low shelf, one waters a healthy leafy plant with a small metal watering can, another gently wipes a broad leaf with a cloth; warm caring scene",
+      "filename": "PFLANZENDIENST.png"
+    },
+    {
+      "folder": "rollen",
+      "title": "ZEITWACHE",
+      "subject": "a primary-school child responsible for time holds a small wooden sand timer and points to a simple round classroom clock; two classmates continue working nearby; clear emphasis on keeping track of group working time",
+      "filename": "ZEITWACHE.png"
+    },
+    {
+      "folder": "material",
+      "title": "SCHERE",
+      "subject": "one large child-safe pair of scissors with rounded metal tips and sage green handles, a sheet of warm ochre craft paper with a neatly cut simple star, small paper scraps; uncluttered stationery still life",
+      "filename": "SCHERE.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "JETZT",
+      "subject": "a large friendly terracotta right-pointing arrow aimed at one clearly highlighted picture card depicting an open exercise book and pencil, two faint smaller cards behind representing later activities; a small blue clock and bright ochre emphasis rays indicate the current activity; no words within illustration",
+      "filename": "JETZT.png"
+    }
+  ]
+}

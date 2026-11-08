@@ -1,0 +1,132 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "source": "public/assets/journal/Tagestransparenz_Kartenbibliothek.md",
+  "references": [
+    "public/assets/journal/SACHUNTERRICHT.png",
+    "public/assets/journal/PARTNERARBEIT.png"
+  ],
+  "sharedPrompt": "Use case: illustration-story. Asset type: one finished German primary-school daily schedule card, PNG, 1536x1024 landscape 3:2, opaque pure white background. Input images are STYLE REFERENCES only, not edit targets. Match the existing journal series closely: delicate graphite/ink outlines, softly textured hand-painted watercolour in muted sage green, dusty blue, warm ochre, terracotta and cream; friendly children's book illustration, tiny restrained decorative dots/swirls. A cohesive vignette occupies the upper roughly 70%, with generous white margin and comfortable room around all subjects. Bottom 20% is a large perfectly readable BLACK HEAVY GEOMETRIC SANS SERIF uppercase German title, centered, same typography as references. Keep a clear white gap between artwork and title. Fit the entire title on ONE line with safe side margins, reduce font size for long words. Primary-school children about 6–10 years old, warm expressive faces, natural body proportions, varied appearances. No border, no rounded card, no drop shadow, no watermark, no other words or lettering in artwork. Produce exactly ONE card, not a collage or sheet.",
+  "promptAssembly": "sharedPrompt + \"\\nSubject: \" + subject + \".\\nText (verbatim): \\\"\" + title + \"\\\".\"",
+  "cards": [
+    {
+      "folder": "faecher",
+      "title": "FRANZÖSISCH",
+      "subject": "two primary-school children greeting one another and practising a friendly conversation, a small French tricolour flag with vertical blue-white-red stripes beside a closed picture book and a simple miniature Eiffel Tower; speech bubbles contain a waving-hand pictogram only, no words",
+      "filename": "FRANZÖSISCH.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "TECHNIK",
+      "subject": "two primary-school children exploring a simple technical construction at a wooden desk: one turns a large wooden gear connected to a second gear, another assembles a small wooden bridge with blocks; simple tools and a clear unlettered construction sketch, no electronics or branding",
+      "filename": "TECHNIK.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "SOZIALES LERNEN",
+      "subject": "three diverse primary-school children practising kindness and cooperation, one helps a classmate pick up dropped pencils while another offers a shared box of crayons; a small warm heart pictogram above the group, friendly supportive classroom scene",
+      "filename": "SOZIALES_LERNEN.png"
+    },
+    {
+      "folder": "faecher",
+      "title": "VERKEHRSERZIEHUNG",
+      "subject": "three primary-school children learning how to cross a street safely with a friendly adult: they wait together at a zebra crossing on the pavement, looking toward the road, a small car stopped before the crossing and a pedestrian signal showing a green walking figure; clear school traffic lesson",
+      "filename": "VERKEHRSERZIEHUNG.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "OFFENER ANFANG",
+      "subject": "three primary-school children arriving gradually and freely choosing calm morning activities in a welcoming classroom: one hangs up a backpack, one does a wooden puzzle at a table, one looks at a book on a cushion; early morning sunlight and a teacher welcoming at the door",
+      "filename": "OFFENER_ANFANG.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "ERZÄHLKREIS",
+      "subject": "four diverse primary-school children sitting in a circle on a small classroom rug, one child holds up a seashell and shares an experience while the others listen, a small speech bubble with a beach pictogram above the speaker, no words",
+      "filename": "ERZÄHLKREIS.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "GEFÜHLSRUNDE",
+      "subject": "four primary-school children in a small circle sharing their feelings using simple round emotion cards showing happy, sad and calm faces; one child gently holds a chosen feeling card while classmates listen kindly, no words or text",
+      "filename": "GEFÜHLSRUNDE.png"
+    },
+    {
+      "folder": "tagesablauf",
+      "title": "SCHULTASCHE PACKEN",
+      "subject": "two primary-school children carefully packing their schoolbags at a wooden classroom desk; one places an exercise book into an open backpack, the other puts a pencil case beside a water bottle in another bag, completed papers and a small lunchbox nearby; end-of-day organisation",
+      "filename": "SCHULTASCHE_PACKEN.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "WUNSCHPARTNER",
+      "subject": "four primary-school children forming two freely chosen working pairs, one child invites a smiling classmate with an open-hand gesture while the other pair sits together with an exercise book; small heart pictogram indicates choosing a preferred partner, warm inclusive scene",
+      "filename": "WUNSCHPARTNER.png"
+    },
+    {
+      "folder": "sozialformen",
+      "title": "ZUFALLSPARTNER",
+      "subject": "four primary-school children forming pairs by drawing matching picture tokens from a small cloth bag; two children show matching leaf tokens and the other two matching star tokens, a teacher holds the bag; clear random partner selection, no numbers or words",
+      "filename": "ZUFALLSPARTNER.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "LERNTHEKE",
+      "subject": "three primary-school children choosing individual learning tasks from one long low wooden classroom counter with four clearly separated trays: counting counters, a puzzle, picture cards and paper with pencils; one child takes a tray toward a desk, another selects a task",
+      "filename": "LERNTHEKE.png"
+    },
+    {
+      "folder": "arbeitsformen",
+      "title": "MATHEKONFERENZ",
+      "subject": "three primary-school children discussing different counting strategies at a round wooden table, one explains red and blue counters grouped on a mat, another points to a different arrangement of counters on paper and a third listens with a thoughtful expression; large simple dots and plus sign only, no written equations",
+      "filename": "MATHEKONFERENZ.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "MESSEN",
+      "subject": "two primary-school children measuring classroom objects at a wooden table; one carefully aligns a ruler along the edge of a small book while another measures a wooden block with a flexible tape measure, simple measurement marks with no readable numerals",
+      "filename": "MESSEN.png"
+    },
+    {
+      "folder": "aktivitaeten",
+      "title": "SINGEN",
+      "subject": "four diverse primary-school children standing together singing joyfully, open mouths and relaxed upright posture, a friendly teacher gives a gentle beat with one hand, a few large simple musical notes float above them; no lyrics or lettering",
+      "filename": "SINGEN.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "GRUPPENFEEDBACK",
+      "subject": "four primary-school children sitting around a table reviewing a shared poster with a tree drawing; one points kindly to a detail, another offers a star-shaped feedback token, the others listen and consider suggestions; small speech bubbles with star and light bulb pictograms only",
+      "filename": "GRUPPENFEEDBACK.png"
+    },
+    {
+      "folder": "rueckmeldung",
+      "title": "KNOBELAUFGABE",
+      "subject": "two primary-school children thoughtfully tackling a challenging wooden tangram puzzle at a desk, one considers a piece with a hand near the chin and another tries placing a triangular piece into a simple house silhouette; small light bulb pictogram, positive curiosity",
+      "filename": "KNOBELAUFGABE.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "SPORTFEST",
+      "subject": "a joyful primary-school sports day outside: one child runs between small cones toward a simple finish ribbon, another jumps into a sandpit and two classmates cheer beside a teacher holding a small stopwatch; grass, bunting and muted sports equipment, no lettering",
+      "filename": "SPORTFEST.png"
+    },
+    {
+      "folder": "ereignisse",
+      "title": "THEATERBESUCH",
+      "subject": "four primary-school children with a teacher sitting in a row of theatre seats facing a small stage, muted terracotta curtains frame two friendly puppet characters performing a woodland story, view slightly from behind so the audience and stage are clear; no signs or text",
+      "filename": "THEATERBESUCH.png"
+    },
+    {
+      "folder": "klassendienste",
+      "title": "EINSAMMELDIENST",
+      "subject": "a primary-school child collecting completed worksheets from classmates at two wooden classroom desks, carrying a neat stack and receiving one more sheet from a seated child; a labelled-by-picture tray with a simple paper pictogram nearby, no words",
+      "filename": "EINSAMMELDIENST.png"
+    },
+    {
+      "folder": "steuerkarten",
+      "title": "PLANÄNDERUNG",
+      "subject": "a small classroom picture schedule on a wooden board showing three activity cards in a row; two friendly curved arrows indicate swapping a paint palette card and a book card, a child hand moves one card into its new place, an ochre emphasis burst marks the change; no words within illustration",
+      "filename": "PLANÄNDERUNG.png"
+    }
+  ]
+}
